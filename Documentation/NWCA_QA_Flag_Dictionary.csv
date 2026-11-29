@@ -1,0 +1,8 @@
+"Flag","Definition","Primary_Treatment","Restricted_QA_Treatment","Verification_Status","Source","Application_to_2016"
+"ND","Nondetect","Left-censored","Retain","Documented","2021 NWCA Water Chemistry Metadata","Assumed consistent across survey cycles"
+"L","Less than reporting limit but above MDL","Retain measured concentration","Retain","Documented","2021 NWCA Water Chemistry Metadata","Assumed consistent across survey cycles"
+"Q","Other quality issue","Retain otherwise valid result; sensitivity review","Exclude","Documented","2021 NWCA Water Chemistry Metadata","Assumed consistent across survey cycles"
+"NR","No laboratory result for analyte","Exclude as missing","Exclude","Documented","2021 NWCA Water Chemistry Metadata","Assumed consistent across survey cycles"
+"H","Holding time issue","Retain otherwise valid result; sensitivity review","Exclude","Documented for other analytes","2021 NWCA Water Chemistry Metadata","Assumed consistent across survey cycles"
+"S","Shipping issue","Retain otherwise valid result; sensitivity review","Exclude","Documented for other analytes","2021 NWCA Water Chemistry Metadata","Assumed consistent across survey cycles"
+"","No recorded NARS qualifier","Retain valid concentration","Retain","Operational interpretation","2021 NWCA Water Chemistry Metadata","Assumed consistent across survey cycles"

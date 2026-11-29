@@ -1,0 +1,9 @@
+"Parameter","Original_Usability","Cleaned_QA","Records"
+"Ammonia","REJECT - no usable value","REJECT",11
+"Ammonia","USE - account for <DL/LRL","CENSORED",79
+"Ammonia","USE - flag issue minor","MINOR_ISSUE",166
+"Ammonia","USE - no issues","ACCEPTABLE",426
+"Nitrate-Nitrite","REJECT - no usable value","REJECT",1
+"Nitrate-Nitrite","USE - account for <DL/LRL","CENSORED",368
+"Nitrate-Nitrite","USE - flag issue minor","MINOR_ISSUE",79
+"Nitrate-Nitrite","USE - no issues","ACCEPTABLE",234

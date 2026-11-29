@@ -1,0 +1,13 @@
+"SURVEY_YEAR","LAB","Parameter","Records","Valid_MDL","Unique_MDL","Median_MDL","Valid_RL","Unique_RL","Median_RL"
+"2016","ALS-MDT","Ammonia",701,701,9,0.006,700,7,0.02
+"2016","ALS-MDT","Nitrate-Nitrite",701,701,7,0.01,701,6,0.05
+"2016","UNL","Ammonia",8,8,1,0.01,8,1,0.01
+"2016","UNL","Nitrate-Nitrite",8,8,1,0.01,8,1,0.01
+"2016","UTPHL","Ammonia",17,17,1,0.02,17,1,0.05
+"2016","UTPHL","Nitrate-Nitrite",17,17,2,0.013,17,1,0.1
+"2016","WSLOH","Ammonia",13,13,2,0.015,0,0,
+"2016","WSLOH","Nitrate-Nitrite",13,13,1,0.019,0,0,
+"2021","WRS","Ammonia",709,709,3,0.0014,709,1,0.004
+"2021","WRS","Nitrate-Nitrite",709,709,4,8e-04,709,2,0.02
+"2021","WSLOH","Ammonia",15,15,1,0.012,15,1,0.039
+"2021","WSLOH","Nitrate-Nitrite",15,13,1,0.055,13,1,0.184
