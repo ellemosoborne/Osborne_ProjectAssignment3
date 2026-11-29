@@ -1,5 +1,5 @@
 "Parameter","Scenario","Degrees_of_Freedom","Full_Rank","Chi_Square","P_Value","Nominally_Significant"
-"Ammonia","Balanced",8,TRUE,34.3198507670852,3.55472982325652e-05,TRUE
-"Ammonia","Full Retention",8,TRUE,21.2656801275596,0.00647417605980194,TRUE
-"Nitrate-Nitrite","Balanced",8,TRUE,28.1157326303896,0.000452735753873133,TRUE
-"Nitrate-Nitrite","Full Retention",8,TRUE,26.8141291639907,0.00076116607848562,TRUE
+"Ammonia","Balanced",8,TRUE,33.4185530842482,5.17599807111085e-05,TRUE
+"Ammonia","Full Retention",8,TRUE,17.3762480233671,0.0264211723599678,TRUE
+"Nitrate-Nitrite","Balanced",8,TRUE,18.7542634585325,0.0162305526673655,TRUE
+"Nitrate-Nitrite","Full Retention",8,TRUE,21.56140220762,0.00579656386360688,TRUE

@@ -1,5 +1,5 @@
 "Model","Threshold","Records","Unique_Sites","Originally_Censored","Newly_Censored","Final_Censored","Final_Detected","Censored_Percent","Invalid_Values","Detected_Below_Threshold","Incorrect_Censoring_Limit"
-"Ammonia - Balanced",0.02,778,722,135,210,345,433,44.3444730077121,0,0,0
-"Ammonia - Full Retention",0.1,790,734,147,453,600,190,75.9493670886076,0,0,0
-"Nitrate-Nitrite - Balanced",0.02,778,722,229,184,413,365,53.0848329048843,0,0,0
-"Nitrate-Nitrite - Full Retention",0.1,788,732,239,394,633,155,80.3299492385787,0,0,0
+"Ammonia - Balanced",0.02,782,722,133,211,344,438,43.9897698209719,0,0,0
+"Ammonia - Full Retention",0.1,793,733,144,460,604,189,76.1664564943253,0,0,0
+"Nitrate-Nitrite - Balanced",0.02,781,721,210,187,397,384,50.8322663252241,0,0,0
+"Nitrate-Nitrite - Full Retention",0.1,792,732,221,406,627,165,79.1666666666667,0,0,0
